@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My First Website</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap');
+
+        :root {
+            --stm-blue: #4da8da;
+            --stm-cream: #f5d76e;
+            --stm-dark: #1a1a2e;
+        }
+        
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: var(--stm-dark);
+            color: white;
+            text-align: center;
+        }
+        
+ 
+        h1 {
+            color: var(--stm-cream);
+            font-size: 48px;
+        }
+        button {
+            background-color: var(--stm-blue);
+            color: var(--stm-dark);
+            border: none;
+            padding: 12px 24px;
+            font-size: 16px;
+            border-radius: 8px;
+            cursor: pointer;
+            margin-top: 20px;
+        }
+        button:hover {
+            background-color: #b4befe;
+        }
+        img {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-top: 20px;
+        }
+        a {
+            color: #89b4fa;
+            text-decoration: none;
+            font-size: 18px;
+            display: block;
+            margin-top: 15px;
+        }
+        
+        }
+        a:hover {
+          text-decoration: underline;
+       }
+
+    .about {
+      margin-right: auto;
+      margin-left: auto; 
+      }
+
+    .about h2 {
+    color: #89b4fa;
+    font-size: 28px;
+    margin-bottom: 10px;
+     }
+
+    .about p {
+    font-size: 16px;
+    line-height: 1.6;
+    }
+   </style>
+   </head>
+   <body>
+    <h1 id="title">Hello, world!</h1>
+    <p>This is my first website. I built it myself!</p>
+    
+    <img src="stm-logo.jpg" alt="My picture">
+    
+    <button id="myBtn">Click Me</button>
+
+    <script>
+    document.getElementById("myBtn").onclick = function() {
+        document.getElementById("title").innerText = "You did it";
+     }
+    </script>
+
+    <a href="https://www.google.com" target="_blank">Visit Google</a>
+
+    <div class="about">
+        <h2>About Me</h2>
+        <p>Web developer and designer based in Kumasi. 
+        Creating modern websites that work everywhere.</p>
+   </div>
+
+   </body>
+   </html>
